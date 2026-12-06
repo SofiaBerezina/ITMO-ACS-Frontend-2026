@@ -60,7 +60,7 @@
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-lg);
-  background: var(--color-neutral-800);
+  background: var(--color-media-surface);
   aspect-ratio: 16 / 8.3;
 }
 

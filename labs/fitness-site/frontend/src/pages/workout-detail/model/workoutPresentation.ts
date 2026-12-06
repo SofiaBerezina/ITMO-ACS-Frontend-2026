@@ -3,7 +3,7 @@ import type {
   WorkoutItem,
 } from "../../../entities/workout/model/workouts";
 import type { WorkoutType } from "../../../shared/ui/TrainingBadges";
-import athletePortrait from "../../../assets/images/Athlete.jpg";
+import athletePortrait from "../../../assets/images/Athlete.webp";
 
 type ExercisePresentation = {
   title: string;

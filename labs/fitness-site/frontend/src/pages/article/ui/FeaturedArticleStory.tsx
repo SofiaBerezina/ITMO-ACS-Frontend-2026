@@ -11,8 +11,8 @@ import { ArticleCard } from "../../../entities/article/ui/ArticleCard/ArticleCar
 import { Avatar, Badge, Button } from "../../../shared/ui";
 import { articleSections, recommendations } from "../model/articleContent";
 import { useFeaturedArticleModel } from "../model/useFeaturedArticleModel";
-import strengthImage from "../../../assets/images/Cover.jpg";
-import athleteImage from "../../../assets/images/Athlete.jpg";
+import strengthImage from "../../../assets/images/Cover.webp";
+import athleteImage from "../../../assets/images/Athlete.webp";
 import styles from "./articlePage.module.css";
 
 export const FeaturedArticleStory = () => {

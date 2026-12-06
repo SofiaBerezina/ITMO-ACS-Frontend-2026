@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import Mascot from "../../../assets/images/mascot-hello.png";
+import Mascot from "../../../assets/images/mascot-hello.webp";
 import { Button } from "../../../shared/ui/Button";
 import { PasswordInput, TextInput, Toast } from "../../../shared/ui";
 import { Navbar } from "../../../widgets/header";

@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { Avatar, Badge, Button } from "../../../shared/ui";
 import { Navbar } from "../../../widgets/header";
 import { Footer } from "../../../widgets/footer";
-import athleteImage from "../../../assets/images/Athlete.jpg";
+import athleteImage from "../../../assets/images/Athlete.webp";
 import { FeaturedArticleStory } from "./FeaturedArticleStory";
 import { useArticlePageModel } from "../model/useArticlePageModel";
 import styles from "./articlePage.module.css";

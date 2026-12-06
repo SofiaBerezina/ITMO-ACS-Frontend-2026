@@ -1,6 +1,6 @@
-import strengthImage from "../../../assets/images/Cover.jpg";
-import nutritionImage from "../../../assets/images/Cover-1.jpg";
-import recoveryImage from "../../../assets/images/Cover-2.jpg";
+import strengthImage from "../../../assets/images/Cover.webp";
+import nutritionImage from "../../../assets/images/Cover-1.webp";
+import recoveryImage from "../../../assets/images/Cover-2.webp";
 
 export type BlogPostCategory =
   "nutrition" | "health" | "motivation" | "recovery" | "science";

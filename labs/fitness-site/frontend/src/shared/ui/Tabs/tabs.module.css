@@ -25,7 +25,7 @@
 
 .tabs button.active {
   border-color: var(--color-primary);
-  color: var(--color-surface);
+  color: var(--color-text-on-primary);
   background-color: var(--color-primary);
 }
 

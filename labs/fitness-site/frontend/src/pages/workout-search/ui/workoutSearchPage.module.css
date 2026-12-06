@@ -210,12 +210,12 @@
 
 .filterChip:nth-child(2n) {
   background: var(--color-badge-blue-bg);
-  color: #075985;
+  color: var(--color-badge-blue-text);
 }
 
 .filterChip:nth-child(3n) {
   background: var(--color-badge-orange-bg);
-  color: #9a3412;
+  color: var(--color-badge-orange-text);
 }
 
 .workouts {

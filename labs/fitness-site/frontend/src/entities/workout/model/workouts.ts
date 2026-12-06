@@ -2,12 +2,12 @@ import type {
   SkillLevel,
   WorkoutType,
 } from "../../../shared/ui/TrainingBadges";
-import strengthImage from "../../../assets/images/strength.jpg";
-import yogaImage from "../../../assets/images/yoga.jpg";
-import runnerImage from "../../../assets/images/runner.jpg";
-import stretchImage from "../../../assets/images/stretch.jpg";
-import athleteImage from "../../../assets/images/Athlete.jpg";
-import coverImage from "../../../assets/images/Cover.jpg";
+import strengthImage from "../../../assets/images/strength.webp";
+import yogaImage from "../../../assets/images/yoga.webp";
+import runnerImage from "../../../assets/images/runner.webp";
+import stretchImage from "../../../assets/images/stretch.webp";
+import athleteImage from "../../../assets/images/Athlete.webp";
+import coverImage from "../../../assets/images/Cover.webp";
 
 export type WorkoutItem = {
   slug: string;

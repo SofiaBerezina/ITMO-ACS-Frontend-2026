@@ -91,7 +91,24 @@
     display: none;
   }
 
+  .buttons {
+    gap: 8px;
+  }
+
+  .startButton {
+    height: 44px;
+    padding-inline: 8px;
+    font-size: 11px;
+  }
+
   .menuToggle {
     display: grid;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .startButton {
+    display: none;
   }
 }

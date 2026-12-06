@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import { ThemeToggle } from "../../features/theme";
 import { Button } from "../../shared/ui/Button";
 import { Logo } from "../../shared/ui/Logo";
 import { NavLink, useNavigate } from "react-router-dom";
@@ -45,6 +46,7 @@ export const Navbar = () => {
         </NavLink>
       </nav>
       <div className={styles.buttons}>
+        <ThemeToggle />
         {isAuthenticated ? (
           <>
             <Button
@@ -64,6 +66,7 @@ export const Navbar = () => {
               onClick={() => navigate("/login")}
             />
             <Button
+              className={styles.startButton}
               text="Начать бесплатно"
               variant="basic"
               onClick={() => navigate("/register")}

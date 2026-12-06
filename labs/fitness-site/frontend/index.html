@@ -7,6 +7,14 @@
       name="description"
       content="FitLife — тренировки, полезные статьи и отслеживание прогресса."
     />
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem("fitlife-theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      })();
+    </script>
     <title>FitLife</title>
   </head>
   <body>

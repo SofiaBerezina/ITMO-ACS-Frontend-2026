@@ -33,12 +33,12 @@
 
 .blue {
   background: var(--color-badge-blue-bg);
-  color: #075985;
+  color: var(--color-badge-blue-text);
 }
 
 .orange {
   background: var(--color-badge-orange-bg);
-  color: #9a3412;
+  color: var(--color-badge-orange-text);
 }
 
 .neutral {
@@ -48,7 +48,7 @@
 
 .error {
   background: var(--color-error-bg);
-  color: #b91c1c;
+  color: var(--color-error-text);
 }
 
 .success {

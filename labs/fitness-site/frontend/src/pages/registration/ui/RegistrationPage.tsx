@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
-import Mascot from "../../../assets/images/mascot-hello.png";
+import Mascot from "../../../assets/images/mascot-hello.webp";
 import {
   Modal,
   PasswordInput,

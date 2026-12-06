@@ -1,5 +1,5 @@
-import nutritionImage from "../../../assets/images/Cover-1.jpg";
-import recoveryImage from "../../../assets/images/Cover-2.jpg";
+import nutritionImage from "../../../assets/images/Cover-1.webp";
+import recoveryImage from "../../../assets/images/Cover-2.webp";
 
 export const articleSections = [
   { id: "why", title: "Начните не с цели, а с причины" },

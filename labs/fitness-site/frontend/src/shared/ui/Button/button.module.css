@@ -33,26 +33,26 @@
 }
 
 .alarm {
-  background-color: var(--color-error);
-  color: var(--color-surface);
+  background-color: var(--color-error-dark);
+  color: var(--color-text-on-danger);
 
   &:hover {
-    background-color: var(--color-error-dark);
+    filter: brightness(0.9);
   }
 }
 
 .basic {
   background-color: var(--color-primary);
-  color: var(--color-surface);
+  color: var(--color-text-on-primary);
 
   &:hover {
-    background-color: var(--color-success);
+    background-color: var(--color-primary-hover);
   }
 }
 
 .text {
   background-color: var(--color-bg);
-  color: var(--color-neutral-900);
+  color: var(--color-text);
 
   &:hover {
     background-color: var(--color-primary-bg);
@@ -62,7 +62,7 @@
 .contoured {
   border-color: var(--color-neutral-200);
   background-color: var(--color-bg);
-  color: var(--color-neutral-900);
+  color: var(--color-text);
 
   &:hover {
     background-color: var(--color-primary-bg);

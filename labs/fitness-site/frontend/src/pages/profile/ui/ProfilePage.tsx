@@ -1,12 +1,13 @@
 import { Check, CheckCircle2, Pencil } from "lucide-react";
 import { Link } from "react-router-dom";
 import { MetricCard } from "../../../entities/metric/ui/MetricCard/MetricCard";
+import { ThemeToggle } from "../../../features/theme";
 import { Avatar, Button, Logo } from "../../../shared/ui";
 import { WeightProgressChart } from "../../../widgets/weight-progress-chart";
 import { sections } from "../model/profile";
 import { ProfileWorkoutSection } from "./ProfileWorkoutSection";
 import { useProfilePageModel } from "../model/useProfilePageModel";
-import athletePortrait from "../../../assets/images/Athlete.jpg";
+import athletePortrait from "../../../assets/images/Athlete.webp";
 import styles from "./profilePage.module.css";
 
 export const ProfilePage = () => {
@@ -40,6 +41,7 @@ export const ProfilePage = () => {
             <Link to="/#workouts">Тренировки</Link>
             <Link to="/#articles">Блог</Link>
           </nav>
+          <ThemeToggle />
           <div className={styles.account}>
             <Avatar
               name={user?.displayName ?? "Пользователь"}

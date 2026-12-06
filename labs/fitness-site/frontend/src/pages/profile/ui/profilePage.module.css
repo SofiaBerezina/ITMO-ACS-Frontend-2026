@@ -158,7 +158,7 @@
   height: 7px;
   overflow: hidden;
   border-radius: var(--radius-full);
-  background: #d7eee0;
+  background: var(--color-primary-track);
 }
 
 .goalTrack > span {
@@ -275,7 +275,7 @@
   place-items: center;
   border-radius: 12px;
   background: var(--color-badge-blue-bg);
-  color: #075985;
+  color: var(--color-badge-blue-text);
 }
 
 .workoutIconDone {
@@ -321,7 +321,7 @@
 .statusPlanned,
 .durationBadge {
   background: var(--color-badge-blue-bg);
-  color: #075985;
+  color: var(--color-badge-blue-text);
 }
 
 .statusDone {
@@ -363,7 +363,7 @@
   gap: 8px;
   margin-top: 18px;
   padding: 11px 14px;
-  border: 1px solid #bbf7d0;
+  border: 1px solid var(--color-primary-track);
   border-radius: var(--radius-sm);
   background: var(--color-primary-bg);
   color: var(--color-primary-dark);
@@ -414,7 +414,7 @@
 
 .caloriesBadge {
   background: var(--color-badge-orange-bg);
-  color: #9a3412;
+  color: var(--color-badge-orange-text);
 }
 
 .feelingOptions {
@@ -813,5 +813,11 @@
     flex-wrap: wrap;
     gap: 6px 12px;
     padding-block: 18px;
+  }
+}
+
+@media (max-width: 360px) {
+  .account {
+    display: none;
   }
 }

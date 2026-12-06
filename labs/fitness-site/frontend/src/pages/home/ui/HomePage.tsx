@@ -13,7 +13,7 @@ import {
   Tabs,
   TextInput,
 } from "../../../shared/ui";
-import character from "../../../assets/images/fitlife_ch.png";
+import character from "../../../assets/images/fitlife_ch.webp";
 import { useNavigate } from "react-router-dom";
 import styles from "./homePage.module.css";
 
@@ -51,7 +51,14 @@ export const HomePage = () => {
             </Button>
           </div>
           <div className={styles.heroVisual}>
-            <img src={character} alt="Фирменный персонаж" />
+            <img
+              src={character}
+              alt="Фирменный персонаж"
+              width={561}
+              height={600}
+              fetchPriority="high"
+              decoding="async"
+            />
           </div>
         </section>
 

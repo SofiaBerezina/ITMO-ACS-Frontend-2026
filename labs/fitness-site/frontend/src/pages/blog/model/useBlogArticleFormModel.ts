@@ -23,6 +23,54 @@ type UseBlogArticleFormModelOptions = {
 const isArticleCategory = (value: string): value is ArticleCategory =>
   Object.hasOwn(backendCategoryByArticleCategory, value);
 
+const optimizeCoverImage = (file: File) =>
+  new Promise<string>((resolve, reject) => {
+    const objectUrl = URL.createObjectURL(file);
+    const image = new Image();
+
+    image.onload = () => {
+      URL.revokeObjectURL(objectUrl);
+      const scale = Math.min(
+        1,
+        1280 / image.naturalWidth,
+        720 / image.naturalHeight,
+      );
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(image.naturalWidth * scale);
+      canvas.height = Math.round(image.naturalHeight * scale);
+      const context = canvas.getContext("2d");
+      if (!context) {
+        reject(new Error("Could not process article cover"));
+        return;
+      }
+
+      context.drawImage(image, 0, 0, canvas.width, canvas.height);
+      canvas.toBlob(
+        (blob) => {
+          if (!blob) {
+            reject(new Error("Could not encode article cover"));
+            return;
+          }
+          const reader = new FileReader();
+          reader.onload = () => {
+            if (typeof reader.result === "string") resolve(reader.result);
+            else reject(new Error("Could not read optimized article cover"));
+          };
+          reader.onerror = () => reject(reader.error);
+          reader.readAsDataURL(blob);
+        },
+        "image/webp",
+        0.82,
+      );
+    };
+
+    image.onerror = () => {
+      URL.revokeObjectURL(objectUrl);
+      reject(new Error("Could not load article cover"));
+    };
+    image.src = objectUrl;
+  });
+
 export const useBlogArticleFormModel = ({
   onArticleCreated,
 }: UseBlogArticleFormModelOptions) => {
@@ -107,15 +155,7 @@ export const useBlogArticleFormModel = ({
 
     setIsSubmitting(true);
     try {
-      const featuredImage = await new Promise<string>((resolve, reject) => {
-        const reader = new FileReader();
-        reader.onload = () => {
-          if (typeof reader.result === "string") resolve(reader.result);
-          else reject(new Error("Could not read article cover"));
-        };
-        reader.onerror = () => reject(reader.error);
-        reader.readAsDataURL(imageFile);
-      });
+      const featuredImage = await optimizeCoverImage(imageFile);
 
       const { data } = await axios.post<BlogPostRecord>("/api/blog/posts", {
         authorId: user.id,
